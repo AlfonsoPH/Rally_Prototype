@@ -1379,6 +1379,51 @@ Transform:
   - {fileID: 1850468221}
   m_Father: {fileID: 949301010}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1409941272
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1409941274}
+  - component: {fileID: 1409941273}
+  m_Layer: 0
+  m_Name: ServeLessonManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1409941273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1409941272}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e6b42feda2f107439fb9bf3ce80e20f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PickleballXR.ServeLessonManager
+  courtController: {fileID: 2664707654191458889}
+--- !u!4 &1409941274
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1409941272}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -114.7, y: 4.7, z: 54.8}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1532797475
 GameObject:
   m_ObjectHideFlags: 0
@@ -1981,6 +2026,32 @@ MonoBehaviour:
   installationRoutineCheckpoint:
     _installationRoutineId: 2063f481-1b63-4eda-9ee8-a00df98536bc
     _installationVariants: []
+--- !u!1 &2140448723 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5611231809736504770, guid: 4a1310253d841ac4f97a4d86861f9c98, type: 3}
+  m_PrefabInstance: {fileID: 2664707654191458885}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &2140448727
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2140448723}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.9144001, y: 0, z: 0.922287}
+  m_Center: {x: 1.5239999, y: 0.018, z: 4.415657}
 --- !u!1001 &968504928113204611
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2101,8 +2172,76 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6094645907363335654, guid: 4a1310253d841ac4f97a4d86861f9c98, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2664707654191458889}
+    - targetCorrespondingSourceObject: {fileID: 6001446346097644413, guid: 4a1310253d841ac4f97a4d86861f9c98, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2664707654191458891}
+    - targetCorrespondingSourceObject: {fileID: 3979664740129082908, guid: 4a1310253d841ac4f97a4d86861f9c98, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2664707654191458890}
+    - targetCorrespondingSourceObject: {fileID: 5611231809736504770, guid: 4a1310253d841ac4f97a4d86861f9c98, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2140448727}
   m_SourcePrefab: {fileID: 100100000, guid: 4a1310253d841ac4f97a4d86861f9c98, type: 3}
+--- !u!1 &2664707654191458886 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6094645907363335654, guid: 4a1310253d841ac4f97a4d86861f9c98, type: 3}
+  m_PrefabInstance: {fileID: 2664707654191458885}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2664707654191458887 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3979664740129082908, guid: 4a1310253d841ac4f97a4d86861f9c98, type: 3}
+  m_PrefabInstance: {fileID: 2664707654191458885}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2664707654191458888 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6001446346097644413, guid: 4a1310253d841ac4f97a4d86861f9c98, type: 3}
+  m_PrefabInstance: {fileID: 2664707654191458885}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2664707654191458889
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2664707654191458886}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62c01926cc014db479999bfcb25f72a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PickleballXR.PickleballCourtController
+  startMode: 2
+--- !u!114 &2664707654191458890
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2664707654191458887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 433b06b86e562ba4884f0cf2807847ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PickleballXR.PickleballSurface
+  surface: 0
+  ballTag: Ball
+--- !u!114 &2664707654191458891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2664707654191458888}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 433b06b86e562ba4884f0cf2807847ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PickleballXR.PickleballSurface
+  surface: 0
+  ballTag: Ball
 --- !u!1001 &4426484266870834149
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2167,6 +2306,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7396213692648095969, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: m_TagString
+      value: Ball
+      objectReference: {fileID: 0}
     - target: {fileID: 8910686480051373683, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
       propertyPath: m_Name
       value: BallPlatform
@@ -2174,8 +2317,52 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7396213692648095969, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4426484266870834152}
+    - targetCorrespondingSourceObject: {fileID: 7396213692648095969, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4426484266870834151}
   m_SourcePrefab: {fileID: 100100000, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+--- !u!1 &4426484266870834150 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7396213692648095969, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+  m_PrefabInstance: {fileID: 4426484266870834149}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4426484266870834151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4426484266870834150}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d5518a5e71da2b4e8fe8b38a0b2c488, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BallHitDetector
+--- !u!65 &4426484266870834152
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4426484266870834150}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -2191,3 +2378,4 @@ SceneRoots:
   - {fileID: 4426484266870834149}
   - {fileID: 949301010}
   - {fileID: 968504928113204611}
+  - {fileID: 1409941274}
