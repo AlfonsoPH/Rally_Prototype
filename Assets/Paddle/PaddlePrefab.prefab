@@ -1175,7 +1175,7 @@ GameObject:
   - component: {fileID: 2823698384079800251}
   - component: {fileID: 4977899123120380388}
   m_Layer: 0
-  m_Name: Paddle 1
+  m_Name: PaddlePrefab
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1215,7 +1215,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7396213692648095969}
   serializedVersion: 5
-  m_Mass: 1
+  m_Mass: 0.025
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
