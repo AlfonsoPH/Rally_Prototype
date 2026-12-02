@@ -582,6 +582,34 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 46955ff892e6429489692d3f1025ecbe, type: 2}
+    - target: {fileID: 2387596394981124421, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2387596394981124421, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2387596394981124421, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2222375301068649318}
+    - target: {fileID: 2387596394981124421, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: LoadLesson
+      objectReference: {fileID: 0}
+    - target: {fileID: 2387596394981124421, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: LessonLoader, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2387596394981124421, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2387596394981124421, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 2792609264317611013, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -626,6 +654,34 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3277656612434745330, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3277656612434745330, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3277656612434745330, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2222375301068649318}
+    - target: {fileID: 3277656612434745330, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: LoadLesson
+      objectReference: {fileID: 0}
+    - target: {fileID: 3277656612434745330, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: LessonLoader, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3277656612434745330, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3277656612434745330, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 4013654889928726813, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -634,10 +690,74 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 46955ff892e6429489692d3f1025ecbe, type: 2}
+    - target: {fileID: 4580513105376340662, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_Interactable
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4580513105376340662, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4580513105376340662, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4580513105376340662, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2222375301068649318}
+    - target: {fileID: 4580513105376340662, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: LoadLesson
+      objectReference: {fileID: 0}
+    - target: {fileID: 4580513105376340662, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: LessonLoader, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4580513105376340662, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4580513105376340662, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 4884332020549866476, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 2bfe32b7753c3e643adddf7a8ee0e2c8, type: 2}
+    - target: {fileID: 5073828090901579939, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_Interactable
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5073828090901579939, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5073828090901579939, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5073828090901579939, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2222375301068649318}
+    - target: {fileID: 5073828090901579939, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: LoadLesson
+      objectReference: {fileID: 0}
+    - target: {fileID: 5073828090901579939, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: LessonLoader, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5073828090901579939, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5073828090901579939, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 6957885419189328900, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -666,6 +786,34 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 46955ff892e6429489692d3f1025ecbe, type: 2}
+    - target: {fileID: 9156819374693367608, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156819374693367608, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156819374693367608, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2222375301068649318}
+    - target: {fileID: 9156819374693367608, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: LoadLesson
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156819374693367608, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: LessonLoader, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156819374693367608, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156819374693367608, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 9193958400549854678, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -680,7 +828,27 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7434782238559200698, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 7969855705305756799, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2222375301068649318}
   m_SourcePrefab: {fileID: 100100000, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+--- !u!1 &2222375301068649317 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7969855705305756799, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+  m_PrefabInstance: {fileID: 2222375301068649316}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2222375301068649318
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2222375301068649317}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d928a847eb5c0b4b9a70cbe2229bb62, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LessonLoader
 --- !u!1001 &8366177956990861839
 PrefabInstance:
   m_ObjectHideFlags: 0
