@@ -32,6 +32,7 @@ TagManager:
   - QDSUIToggleCheckboxRadio
   - QDSUIToggleThumbnail
   - Ball
+  - Court
   layers:
   - Default
   - TransparentFX
