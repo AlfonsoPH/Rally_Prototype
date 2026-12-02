@@ -758,6 +758,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 5650258154431412452, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6957885419189328900, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

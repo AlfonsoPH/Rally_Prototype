@@ -54,10 +54,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6301184304370057199, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6301184304370057199, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6301184304370057199, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
+      propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6301184304370057199, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
@@ -65,7 +69,15 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 5086311452068064094}
     - target: {fileID: 6301184304370057199, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
+      propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 7148650324098026233}
+    - target: {fileID: 6301184304370057199, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6301184304370057199, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
+      propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6301184304370057199, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
@@ -73,11 +85,23 @@ PrefabInstance:
       value: OnGrabbed
       objectReference: {fileID: 0}
     - target: {fileID: 6301184304370057199, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
+      propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: OnGrab
+      objectReference: {fileID: 0}
+    - target: {fileID: 6301184304370057199, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: BallPickup, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6301184304370057199, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
+      propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: ServiceEquipmentTracker, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6301184304370057199, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 6301184304370057199, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
+      propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 8967859670648118333, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
@@ -110,3 +134,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BallPickup
   spawner: {fileID: 0}
+--- !u!114 &7148650324098026233 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8274098401476667331, guid: 67f91656f142a334e99a31faeb0d85cb, type: 3}
+  m_PrefabInstance: {fileID: 1289888975090937146}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6696290118518262942}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eba82b09005609f43880a265c08a36eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ServiceEquipmentTracker

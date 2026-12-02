@@ -275,6 +275,8 @@ GameObject:
   - component: {fileID: 6301184304370057199}
   - component: {fileID: -4287219571157533375}
   - component: {fileID: 1911631661709721753}
+  - component: {fileID: 8274098401476667331}
+  - component: {fileID: 890781633400719049}
   m_Layer: 0
   m_Name: BallTemplate
   m_TagString: Ball
@@ -465,9 +467,33 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 8274098401476667331}
+        m_TargetAssemblyTypeName: ServiceEquipmentTracker, Assembly-CSharp
+        m_MethodName: OnGrab
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   _whenUnselect:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 8274098401476667331}
+        m_TargetAssemblyTypeName: ServiceEquipmentTracker, Assembly-CSharp
+        m_MethodName: OnRelease
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   _whenMove:
     m_PersistentCalls:
       m_Calls: []
@@ -529,6 +555,33 @@ MonoBehaviour:
   bounceSound: {fileID: 4469453731392534489}
   minimumImpact: 0.5
   cooldown: 0.08
+--- !u!114 &8274098401476667331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5550857317974647204}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eba82b09005609f43880a265c08a36eb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ServiceEquipmentTracker
+  isPaddle: 0
+--- !u!114 &890781633400719049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5550857317974647204}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12a4ccce8209f7048b283e63a39c9039, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ServeBallTracker
+  netZ: 0
+  serveTimeout: 10
 --- !u!1 &8493161587541684034
 GameObject:
   m_ObjectHideFlags: 0
