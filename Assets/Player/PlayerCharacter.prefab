@@ -325,7 +325,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: 1735b3a5-6b02-42a3-bbee-e48234afe14b
-  instanceId: b94d1b37-3859-4fc9-8c4f-4d30d116d0de
+  instanceId: 1b69a12a-d8e4-426d-994f-8d31948eda5c
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: 
@@ -547,7 +547,7 @@ MonoBehaviour:
   _validBodyTrackingDelay: 0.25
   _debugDrawSkeleton: 0
   _debugSkeletonColor: {r: 1, g: 1, b: 1, a: 1}
-  _enableAIMotionSynthesizer: 1
+  _enableAIMotionSynthesizer: 0
   _aiMotionSynthesizerConfig:
     Config: {fileID: 4900000, guid: 2daf6a3a621fc694cb3e41036fcba525, type: 3}
     ModelAsset: {fileID: 4900000, guid: 87370038fff43cb45aacf743d9b307b9, type: 3}
@@ -574,7 +574,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6310629754850639335}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 13f1ea40dce85ed428082d743c4f66fd, type: 3}
   m_Name: 

@@ -16,6 +16,14 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: e3ed430ad83cda94093b76df5f30c077, type: 2}
+    - target: {fileID: 1193454029492567157, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2bfe32b7753c3e643adddf7a8ee0e2c8, type: 2}
+    - target: {fileID: 3618832982458595238, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2bfe32b7753c3e643adddf7a8ee0e2c8, type: 2}
     - target: {fileID: 3803318415334206580, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

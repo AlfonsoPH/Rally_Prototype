@@ -16,6 +16,26 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 9469fe6295d8410489ab8b334f26a91d, type: 2}
+    - target: {fileID: 886938998764187757, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
+      propertyPath: m_fontColor.b
+      value: 0.20784314
+      objectReference: {fileID: 0}
+    - target: {fileID: 886938998764187757, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
+      propertyPath: m_fontColor.g
+      value: 0.9019608
+      objectReference: {fileID: 0}
+    - target: {fileID: 886938998764187757, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
+      propertyPath: m_fontColor.r
+      value: 0.6392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 886938998764187757, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4281722531
+      objectReference: {fileID: 0}
+    - target: {fileID: 3618832982458595238, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 46955ff892e6429489692d3f1025ecbe, type: 2}
     - target: {fileID: 3803318415334206580, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -79,6 +99,22 @@ PrefabInstance:
     - target: {fileID: 7967956673204181507, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7995062850216480491, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
+      propertyPath: m_fontColor.b
+      value: 0.20784314
+      objectReference: {fileID: 0}
+    - target: {fileID: 7995062850216480491, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
+      propertyPath: m_fontColor.g
+      value: 0.9019608
+      objectReference: {fileID: 0}
+    - target: {fileID: 7995062850216480491, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
+      propertyPath: m_fontColor.r
+      value: 0.6392157
+      objectReference: {fileID: 0}
+    - target: {fileID: 7995062850216480491, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4281722531
       objectReference: {fileID: 0}
     - target: {fileID: 8215571115573720574, guid: 40785794e7b21a8459403d5cb7dcbeff, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'

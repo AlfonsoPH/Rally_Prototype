@@ -2599,7 +2599,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 347669631794419942}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e8a5e48a5d0c96843a3aa7367a2e4ef0, type: 3}
   m_Name: 
@@ -30820,7 +30820,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: 81f55626-5fad-45e9-a1df-184f330da7ba
-  instanceId: 83a41694-bba1-431d-9dee-442fcbd06928
+  instanceId: ecdd6dce-b5b5-4edf-a53e-8716808fd148
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: 2063f481-1b63-4eda-9ee8-a00df98536bc
@@ -38607,7 +38607,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: e47682b9-c270-40b1-b16d-90b627a5ce1b
-  instanceId: c0e786c6-bfec-4a8a-a32a-2fefc534354f
+  instanceId: 539f6610-733f-4b4f-a8cf-07c487932eca
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: 
@@ -42976,7 +42976,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4735169794135724001}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e8a5e48a5d0c96843a3aa7367a2e4ef0, type: 3}
   m_Name: 
@@ -75124,7 +75124,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7792259478336409101}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e8a5e48a5d0c96843a3aa7367a2e4ef0, type: 3}
   m_Name: 
@@ -78956,7 +78956,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7947460625081821665}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e8a5e48a5d0c96843a3aa7367a2e4ef0, type: 3}
   m_Name: 
