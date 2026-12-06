@@ -309,6 +309,10 @@ MonoBehaviour:
   completionSoundDelay: 1
   validServeSound: {fileID: 73186500}
   invalidServeSound: {fileID: 1053040729}
+  targetZoneRenderer: {fileID: 635334632}
+  validZoneColor: {r: 0, g: 1, b: 0, a: 1}
+  invalidZoneColor: {r: 1, g: 0, b: 0, a: 1}
+  zoneFlashDuration: 1
 --- !u!4 &388974112 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1852186424941064671, guid: 9370c300ff6ffef4883611a6988f5a2b, type: 3}

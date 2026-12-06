@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using System.Collections;
 
 public class ServiceLesson : MonoBehaviour
 {
@@ -30,6 +31,19 @@ public class ServiceLesson : MonoBehaviour
     public AudioSource validServeSound;
     public AudioSource invalidServeSound;
 
+
+    [Header("Target Zone Feedback")]
+    public Renderer targetZoneRenderer;
+
+    public Color validZoneColor = Color.green;
+    public Color invalidZoneColor = Color.red;
+
+    public float zoneFlashDuration = 1f;
+
+    private Color originalZoneColor;
+    private Coroutine zoneFlashCoroutine;
+
+
     private int currentObjective = 0;
     private int successfulServes = 0;
 
@@ -41,9 +55,46 @@ public class ServiceLesson : MonoBehaviour
 
     public int LessonSession { get; private set; }
 
+
     void Start()
     {
+        if (targetZoneRenderer != null)
+        {
+            originalZoneColor =
+                targetZoneRenderer.material.color;
+        }
+
         ResetLesson();
+    }
+
+
+    private void FlashTargetZone(Color flashColor)
+    {
+        if (targetZoneRenderer == null)
+            return;
+
+        if (zoneFlashCoroutine != null)
+        {
+            StopCoroutine(zoneFlashCoroutine);
+        }
+
+        zoneFlashCoroutine = StartCoroutine(
+            FlashZoneRoutine(flashColor)
+        );
+    }
+
+    private IEnumerator FlashZoneRoutine(Color flashColor)
+    {
+        flashColor.a = originalZoneColor.a;
+
+        targetZoneRenderer.material.color = flashColor;
+
+        yield return new WaitForSeconds(zoneFlashDuration);
+
+        targetZoneRenderer.material.color =
+            originalZoneColor;
+
+        zoneFlashCoroutine = null;
     }
 
 
@@ -134,9 +185,16 @@ public class ServiceLesson : MonoBehaviour
 
 
 
+
     public void ValidServe()
     {
         if (!lessonActive) return;
+
+        if (currentObjective != 1 &&
+            currentObjective != 2)
+            return;
+
+        FlashTargetZone(validZoneColor);
 
         if (currentObjective == 1)
         {
@@ -152,8 +210,6 @@ public class ServiceLesson : MonoBehaviour
 
             return;
         }
-
-        if (currentObjective != 2) return;
 
         if (validServeSound != null)
         {
@@ -175,11 +231,15 @@ public class ServiceLesson : MonoBehaviour
 
 
 
+
+
     public void InvalidServe()
     {
         if (!lessonActive || currentObjective < 1 ||
             currentObjective >= 3)
             return;
+
+        FlashTargetZone(invalidZoneColor);
 
         if (invalidServeSound != null)
         {
@@ -199,6 +259,7 @@ public class ServiceLesson : MonoBehaviour
                 + "/" + requiredServes;
         }
     }
+
 
 
     private void CompleteObjective()
@@ -237,6 +298,18 @@ public class ServiceLesson : MonoBehaviour
 
     public void ResetLesson()
     {
+        if (zoneFlashCoroutine != null)
+        {
+            StopCoroutine(zoneFlashCoroutine);
+            zoneFlashCoroutine = null;
+        }
+
+        if (targetZoneRenderer != null)
+        {
+            targetZoneRenderer.material.color =
+                originalZoneColor;
+        }
+
         if (validServeSound != null)
         {
             validServeSound.Stop();
