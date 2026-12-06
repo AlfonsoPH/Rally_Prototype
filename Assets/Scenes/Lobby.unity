@@ -1070,6 +1070,61 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 45026f1cdc6d192439d846e024aca0e0, type: 3}
+--- !u!1 &2100000011
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2100000012}
+  - component: {fileID: 2100000013}
+  m_Layer: 0
+  m_Name: LobbyInstructionsPanel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2100000012
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2100000011}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2100000013
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2100000011}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d9a1f7c5e2b4a80b6c4d1e7f2a39b15, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LobbyInstructionsPanel
+  position: {x: 0, y: 1.5, z: -1.2}
+  yaw: 0
+  scale: 0.001
+  backgroundMat: {fileID: 2100000, guid: 46955ff892e6429489692d3f1025ecbe, type: 2}
+  tileMat: {fileID: 2100000, guid: e605174d5e92e8a4db4ac3ab4fa5e5f5, type: 2}
+  titleMat: {fileID: 2100000, guid: 2bfe32b7753c3e643adddf7a8ee0e2c8, type: 2}
+  bodyMat: {fileID: 2100000, guid: 6e1a3e942ca06b94f98ba2d3114a92c8, type: 2}
+  accentMat: {fileID: 2100000, guid: 4a14baca6f23f604998c0c2060f6f5f6, type: 2}
+  buttonMat: {fileID: 2100000, guid: 5b1fedc20856d3a418463652de186397, type: 2}
+  dividerMat: {fileID: 2100000, guid: e605174d5e92e8a4db4ac3ab4fa5e5f5, type: 2}
+  rememberDismissed: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1082,3 +1137,4 @@ SceneRoots:
   - {fileID: 238966902}
   - {fileID: 1720864479}
   - {fileID: 1967229903}
+  - {fileID: 2100000012}
