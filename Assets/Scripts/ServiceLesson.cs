@@ -8,6 +8,18 @@ public class ServiceLesson : MonoBehaviour
     public GameObject targetZone;
     public TMP_Text feedbackText;
 
+    [Header("Objectives")]
+    public TMP_Text objectivesText;
+
+    [Header("Objective Texts")]
+    public TMP_Text objective1;
+    public TMP_Text objective2;
+    public TMP_Text objective3;
+
+    [Header("Objective Colors")]
+    public Color incompleteColor = Color.white;
+    public Color completedColor = Color.green;
+
     public int requiredServes = 5;
 
     private int currentObjective = 0;
@@ -25,6 +37,28 @@ public class ServiceLesson : MonoBehaviour
     {
         ResetLesson();
     }
+
+
+    private void UpdateObjectives()
+    {
+        if (objectivesText == null)
+            return;
+
+        string color1 = currentObjective >= 1
+            ? "#00FF00" : "#FFFFFF";
+
+        string color2 = currentObjective >= 2
+            ? "#00FF00" : "#FFFFFF";
+
+        string color3 = currentObjective >= 3
+            ? "#00FF00" : "#FFFFFF";
+
+        objectivesText.text =
+            $"<color={color1}>1. Grab equipment and enter the serving zone</color>\n" +
+            $"<color={color2}>2. Perform a successful practice serve</color>\n" +
+            $"<color={color3}>3. Complete {requiredServes} successful serves</color>";
+    }
+
 
 
     public void StartLesson()
@@ -143,6 +177,8 @@ public class ServiceLesson : MonoBehaviour
     {
         currentObjective++;
         lessonBoard.CompleteObjective();
+
+        UpdateObjectives();
     }
 
     private void FinishLesson()
@@ -169,6 +205,7 @@ public class ServiceLesson : MonoBehaviour
         lessonActive = false;
 
         currentObjective = 0;
+        UpdateObjectives();
         successfulServes = 0;
         equipmentGrabbed = false;
         playerInZone = false;

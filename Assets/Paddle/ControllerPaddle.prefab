@@ -1807,6 +1807,7 @@ MonoBehaviour:
   grabDistance: 0.15
   leftGrabButton: 536870912
   rightGrabButton: 134217728
+  grabSound: {fileID: 5346769241154555899}
 --- !u!1 &7634683150510045441
 GameObject:
   m_ObjectHideFlags: 0

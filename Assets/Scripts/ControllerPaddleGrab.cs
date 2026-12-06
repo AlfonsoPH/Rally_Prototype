@@ -18,6 +18,9 @@ public class ControllerPaddleGrab : MonoBehaviour
     public OVRInput.RawButton rightGrabButton =
         OVRInput.RawButton.RHandTrigger;
 
+    [Header("Audio")]
+    public AudioSource grabSound;
+
     private Rigidbody rb;
     private ServiceEquipmentTracker equipmentTracker;
     private bool isHeld;
@@ -39,6 +42,16 @@ public class ControllerPaddleGrab : MonoBehaviour
         rb = GetComponent<Rigidbody>();
 
         equipmentTracker = GetComponent<ServiceEquipmentTracker>();
+
+        if (grabSound == null)
+        {
+            Transform soundObject = transform.Find("GrabSound");
+
+            if (soundObject != null)
+            {
+                grabSound = soundObject.GetComponent<AudioSource>();
+            }
+        }
 
         if (paddleGripPoint == null)
         {
@@ -194,6 +207,11 @@ public class ControllerPaddleGrab : MonoBehaviour
         if (equipmentTracker != null)
         {
             equipmentTracker.OnGrab();
+        }
+
+        if (grabSound != null)
+        {
+            grabSound.Play();
         }
 
         Debug.Log(

@@ -169,6 +169,12 @@ MonoBehaviour:
   servingZone: {fileID: 1243770256}
   targetZone: {fileID: 635334629}
   feedbackText: {fileID: 1979607334}
+  objectivesText: {fileID: 1453454595876184757}
+  objective1: {fileID: 0}
+  objective2: {fileID: 0}
+  objective3: {fileID: 0}
+  incompleteColor: {r: 1, g: 1, b: 1, a: 1}
+  completedColor: {r: 0, g: 1, b: 0, a: 1}
   requiredServes: 5
 --- !u!4 &388974112 stripped
 Transform:
@@ -688,7 +694,7 @@ PrefabInstance:
       objectReference: {fileID: 399983511}
     - target: {fileID: 4704610018301230085, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.8
+      value: 3.2
       objectReference: {fileID: 0}
     - target: {fileID: 4704610018301230085, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1029,6 +1035,17 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 59a3f7c5a98eb374b9eb458ab7b0acf5, type: 3}
+--- !u!114 &1453454595876184757 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3701782657815107636, guid: 59a3f7c5a98eb374b9eb458ab7b0acf5, type: 3}
+  m_PrefabInstance: {fileID: 1453454595876184756}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
