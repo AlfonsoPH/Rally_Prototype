@@ -570,10 +570,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 118376211076090046, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_text
+      value: 'LESSON 01 - Court '
+      objectReference: {fileID: 0}
     - target: {fileID: 139716807039384200, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 46955ff892e6429489692d3f1025ecbe, type: 2}
+    - target: {fileID: 548430409773041779, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_text
+      value: LESSON 03 - Wall
+      objectReference: {fileID: 0}
     - target: {fileID: 1707375820578779939, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -690,9 +698,13 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 46955ff892e6429489692d3f1025ecbe, type: 2}
+    - target: {fileID: 4454305170089792422, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
+      propertyPath: m_text
+      value: LESSON 02 - Serving
+      objectReference: {fileID: 0}
     - target: {fileID: 4580513105376340662, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
       propertyPath: m_Interactable
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4580513105376340662, guid: 19dbadd0a5b09a34487e3a7443a2c043, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
