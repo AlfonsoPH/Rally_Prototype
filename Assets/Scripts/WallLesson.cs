@@ -19,6 +19,12 @@ public class WallLesson : MonoBehaviour
     public TMP_Text progressText;
     public Slider progressBar;
 
+    [Header("Audio")]
+    public AudioSource objectiveCompleteSound;
+
+    public AudioSource lessonCompleteSound;
+    public float completionSoundDelay = 1f;
+
     [Header("Requirements")]
     public int basicTarget = 5;
     public int rallyTarget = 5;
@@ -85,10 +91,13 @@ public class WallLesson : MonoBehaviour
         tracker.playingSurface = playingSurface;
     }
 
+
     public void RegisterWallHit()
     {
         if (!lessonActive)
             return;
+
+        int previousStage = stage;
 
         if (stage == 0)
         {
@@ -130,6 +139,7 @@ public class WallLesson : MonoBehaviour
             feedbackText.text =
                 $"Current rally: {streak}/{advancedTarget}";
 
+
             if (streak >= advancedTarget)
             {
                 stage = 3;
@@ -137,11 +147,28 @@ public class WallLesson : MonoBehaviour
 
                 feedbackText.text =
                     "Lesson Complete!";
+
+                if (lessonCompleteSound != null)
+                {
+                    lessonCompleteSound.PlayDelayed(
+                        completionSoundDelay
+                    );
+                }
             }
         }
 
         UpdateBoard();
+
+        // Play sound only when advancing to a new stage.
+        if (stage > previousStage)
+        {
+            if (objectiveCompleteSound != null)
+            {
+                objectiveCompleteSound.Play();
+            }
+        }
     }
+
 
     public void BreakRally()
     {
@@ -230,6 +257,11 @@ public class WallLesson : MonoBehaviour
 
     public void ResetLesson()
     {
+        if (lessonCompleteSound != null)
+        {
+            lessonCompleteSound.Stop();
+        }
+
         Debug.Log("WALL LESSON: Reset");
 
         lessonActive = false;

@@ -23,6 +23,12 @@ public class CourtLesson : MonoBehaviour
     public TMP_Text progressText;
     public Slider progressBar;
 
+    [Header("Audio")]
+    public AudioSource objectiveCompleteSound;
+
+    public AudioSource lessonCompleteSound;
+    public float completionSoundDelay = 1f;
+
     [Header("Settings")]
     public float requiredStayTime = 1.5f;
     public Color pendingColor = Color.white;
@@ -109,6 +115,11 @@ public class CourtLesson : MonoBehaviour
 
     public void ResetLesson()
     {
+        if (lessonCompleteSound != null)
+        {
+            lessonCompleteSound.Stop();
+        }
+
         StopAllCoroutines();
 
         lessonActive = false;
@@ -133,6 +144,7 @@ public class CourtLesson : MonoBehaviour
         feedbackText.text = "Press Start to begin.";
     }
 
+
     void CompleteStep()
     {
         zones[currentStep].gameObject.SetActive(false);
@@ -143,6 +155,17 @@ public class CourtLesson : MonoBehaviour
         stayTimer = 0f;
 
         UpdateObjectives();
+
+        // Play only when a full objective is completed.
+        if (currentStep == 2 ||
+            currentStep == 3 ||
+            currentStep == 5)
+        {
+            if (objectiveCompleteSound != null)
+            {
+                objectiveCompleteSound.Play();
+            }
+        }
 
         lessonActive = false;
 
@@ -156,6 +179,7 @@ public class CourtLesson : MonoBehaviour
 
         StartCoroutine(NextZone());
     }
+
 
     System.Collections.IEnumerator NextZone()
     {
@@ -219,6 +243,7 @@ public class CourtLesson : MonoBehaviour
             zone.gameObject.SetActive(false);
     }
 
+
     void CompleteLesson()
     {
         lessonActive = false;
@@ -228,5 +253,13 @@ public class CourtLesson : MonoBehaviour
         feedbackText.text =
             "Lesson Complete!\n" +
             "You have learned the court fundamentals.";
+
+        if (lessonCompleteSound != null)
+        {
+            lessonCompleteSound.PlayDelayed(
+                completionSoundDelay
+            );
+        }
     }
+
 }

@@ -22,6 +22,14 @@ public class ServiceLesson : MonoBehaviour
 
     public int requiredServes = 5;
 
+    [Header("Lesson Completion Audio")]
+    public AudioSource lessonCompleteSound;
+    public float completionSoundDelay = 1f;
+
+    [Header("Serve Feedback Audio")]
+    public AudioSource validServeSound;
+    public AudioSource invalidServeSound;
+
     private int currentObjective = 0;
     private int successfulServes = 0;
 
@@ -125,12 +133,18 @@ public class ServiceLesson : MonoBehaviour
     }
 
 
+
     public void ValidServe()
     {
         if (!lessonActive) return;
 
         if (currentObjective == 1)
         {
+            if (validServeSound != null)
+            {
+                validServeSound.Play();
+            }
+
             CompleteObjective();
 
             feedbackText.text =
@@ -140,6 +154,11 @@ public class ServiceLesson : MonoBehaviour
         }
 
         if (currentObjective != 2) return;
+
+        if (validServeSound != null)
+        {
+            validServeSound.Play();
+        }
 
         successfulServes++;
 
@@ -154,10 +173,18 @@ public class ServiceLesson : MonoBehaviour
         }
     }
 
+
+
     public void InvalidServe()
     {
-        if (!lessonActive || currentObjective < 1)
+        if (!lessonActive || currentObjective < 1 ||
+            currentObjective >= 3)
             return;
+
+        if (invalidServeSound != null)
+        {
+            invalidServeSound.Play();
+        }
 
         if (currentObjective == 1)
         {
@@ -173,6 +200,7 @@ public class ServiceLesson : MonoBehaviour
         }
     }
 
+
     private void CompleteObjective()
     {
         currentObjective++;
@@ -180,6 +208,7 @@ public class ServiceLesson : MonoBehaviour
 
         UpdateObjectives();
     }
+
 
     private void FinishLesson()
     {
@@ -196,10 +225,33 @@ public class ServiceLesson : MonoBehaviour
             + "m "
             + Mathf.FloorToInt(elapsed % 60)
             + "s";
+
+        if (lessonCompleteSound != null)
+        {
+            lessonCompleteSound.PlayDelayed(
+                completionSoundDelay
+            );
+        }
     }
+
 
     public void ResetLesson()
     {
+        if (validServeSound != null)
+        {
+            validServeSound.Stop();
+        }
+
+        if (invalidServeSound != null)
+        {
+            invalidServeSound.Stop();
+        }
+
+        if (lessonCompleteSound != null)
+        {
+            lessonCompleteSound.Stop();
+        }
+
         LessonSession++;
 
         lessonActive = false;
