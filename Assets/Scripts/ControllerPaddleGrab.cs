@@ -37,8 +37,15 @@ public class ControllerPaddleGrab : MonoBehaviour
     private static int lastLeftActionFrame = -1;
     private static int lastRightActionFrame = -1;
 
+    private ControllerHaptics haptics;
+
+    public OVRInput.Controller holdingController =
+        OVRInput.Controller.None;
+
     private void Awake()
     {
+        haptics = FindFirstObjectByType<ControllerHaptics>();
+
         rb = GetComponent<Rigidbody>();
 
         equipmentTracker = GetComponent<ServiceEquipmentTracker>();
@@ -176,11 +183,21 @@ public class ControllerPaddleGrab : MonoBehaviour
         {
             leftHeldPaddle = this;
             lastLeftActionFrame = Time.frameCount;
+
+            holdingController = OVRInput.Controller.LTouch;
+
+            if (haptics != null)
+                haptics.VibrateLeft(0.35f, 0.07f);
         }
         else
         {
             rightHeldPaddle = this;
             lastRightActionFrame = Time.frameCount;
+
+            holdingController = OVRInput.Controller.RTouch;
+
+            if (haptics != null)
+                haptics.VibrateRight(0.35f, 0.07f);
         }
 
         if (!rb.isKinematic)
@@ -242,6 +259,8 @@ public class ControllerPaddleGrab : MonoBehaviour
         {
             equipmentTracker.OnRelease();
         }
+
+        holdingController = OVRInput.Controller.None;
 
         Debug.Log("Paddle released");
     }
