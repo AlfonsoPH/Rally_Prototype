@@ -361,6 +361,16 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1852186424941064671, guid: 9370c300ff6ffef4883611a6988f5a2b, type: 3}
   m_PrefabInstance: {fileID: 399983508}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &399983510 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1536433379236147973, guid: 9370c300ff6ffef4883611a6988f5a2b, type: 3}
+  m_PrefabInstance: {fileID: 399983508}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &399983511 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4066991770954198645, guid: 9370c300ff6ffef4883611a6988f5a2b, type: 3}
+  m_PrefabInstance: {fileID: 399983508}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &656702544
 GameObject:
   m_ObjectHideFlags: 0
@@ -974,6 +984,79 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.4, y: 2, z: 3}
   m_Center: {x: 0, y: 1, z: 0}
+--- !u!1001 &1519058016
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2887259468369854158, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: leftAttachPoint
+      value: 
+      objectReference: {fileID: 399983511}
+    - target: {fileID: 2887259468369854158, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: rightAttachPoint
+      value: 
+      objectReference: {fileID: 399983510}
+    - target: {fileID: 4704610018301230085, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4704610018301230085, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4704610018301230085, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -7.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4704610018301230085, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 4704610018301230085, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4704610018301230085, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 4704610018301230085, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4704610018301230085, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4704610018301230085, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 4704610018301230085, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4901085601121504095, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: leftAttachPoint
+      value: 
+      objectReference: {fileID: 399983511}
+    - target: {fileID: 4901085601121504095, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: rightAttachPoint
+      value: 
+      objectReference: {fileID: 399983510}
+    - target: {fileID: 8910686480051373683, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
+      propertyPath: m_Name
+      value: BallPlatform
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d9ec22de8dc76c94a815f60c9745f68d, type: 3}
 --- !u!1 &1566530983
 GameObject:
   m_ObjectHideFlags: 0
@@ -1852,7 +1935,8 @@ PrefabInstance:
       value: PickleballCourt
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 5239137716935168070, guid: 59a3f7c5a98eb374b9eb458ab7b0acf5, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 3093047075801812376, guid: 59a3f7c5a98eb374b9eb458ab7b0acf5, type: 3}
       insertIndex: -1
@@ -1929,3 +2013,4 @@ SceneRoots:
   - {fileID: 1453454595876184756}
   - {fileID: 1566530986}
   - {fileID: 947705000}
+  - {fileID: 1519058016}

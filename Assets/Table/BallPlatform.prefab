@@ -315,9 +315,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 79fd8349754d18a40acf151008b19d00, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PaddleSpawner
-  paddlePrefab: {fileID: 7163735492267377559, guid: 208230aa67ab52a4d9890318d4ae19c3, type: 3}
+  paddlePrefab: {fileID: 5947437701977908004, guid: 208230aa67ab52a4d9890318d4ae19c3, type: 3}
   respawnDelay: 3
   respawnDistance: 1
+  leftAttachPoint: {fileID: 0}
+  rightAttachPoint: {fileID: 0}
 --- !u!1 &869375794774480275
 GameObject:
   m_ObjectHideFlags: 0
@@ -1906,6 +1908,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 79fd8349754d18a40acf151008b19d00, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PaddleSpawner
-  paddlePrefab: {fileID: 6475025103284122478, guid: 76b13bebe71f15a48b4a40dc8e795f1b, type: 3}
+  paddlePrefab: {fileID: 8452171521808056579, guid: 76b13bebe71f15a48b4a40dc8e795f1b, type: 3}
   respawnDelay: 3
   respawnDistance: 1
+  leftAttachPoint: {fileID: 0}
+  rightAttachPoint: {fileID: 0}

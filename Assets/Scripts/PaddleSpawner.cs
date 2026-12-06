@@ -1,11 +1,17 @@
+
 using UnityEngine;
 using System.Collections;
 
 public class PaddleSpawner : MonoBehaviour
 {
+    [Header("Paddle Settings")]
     public GameObject paddlePrefab;
     public float respawnDelay = 3f;
     public float respawnDistance = 1f;
+
+    [Header("Controller Attachment")]
+    public Transform leftAttachPoint;
+    public Transform rightAttachPoint;
 
     private GameObject currentPaddle;
     private bool isRespawning = false;
@@ -21,8 +27,10 @@ public class PaddleSpawner : MonoBehaviour
             return;
 
         if (currentPaddle == null ||
-            Vector3.Distance(currentPaddle.transform.position,
-            transform.position) > respawnDistance)
+            Vector3.Distance(
+                currentPaddle.transform.position,
+                transform.position
+            ) > respawnDistance)
         {
             StartCoroutine(RespawnPaddle());
         }
@@ -41,10 +49,27 @@ public class PaddleSpawner : MonoBehaviour
 
     void SpawnPaddle()
     {
+        if (paddlePrefab == null)
+        {
+            Debug.LogError("Paddle prefab is missing!");
+            return;
+        }
+
         currentPaddle = Instantiate(
             paddlePrefab,
             transform.position,
             transform.rotation
         );
+
+        ControllerPaddleGrab grab =
+            currentPaddle.GetComponent<ControllerPaddleGrab>();
+
+        if (grab != null)
+        {
+            grab.leftAttachPoint = leftAttachPoint;
+            grab.rightAttachPoint = rightAttachPoint;
+
+            Debug.Log("Paddle spawned with both hand references");
+        }
     }
 }
