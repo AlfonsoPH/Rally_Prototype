@@ -19,6 +19,7 @@ public class ControllerPaddleGrab : MonoBehaviour
         OVRInput.RawButton.RHandTrigger;
 
     private Rigidbody rb;
+    private ServiceEquipmentTracker equipmentTracker;
     private bool isHeld;
     private bool heldByLeftHand;
 
@@ -36,6 +37,8 @@ public class ControllerPaddleGrab : MonoBehaviour
     private void Awake()
     {
         rb = GetComponent<Rigidbody>();
+
+        equipmentTracker = GetComponent<ServiceEquipmentTracker>();
 
         if (paddleGripPoint == null)
         {
@@ -188,6 +191,11 @@ public class ControllerPaddleGrab : MonoBehaviour
         rb.position = position;
         rb.rotation = rotation;
 
+        if (equipmentTracker != null)
+        {
+            equipmentTracker.OnGrab();
+        }
+
         Debug.Log(
             useLeftHand
             ? "Paddle attached to LEFT controller"
@@ -211,6 +219,11 @@ public class ControllerPaddleGrab : MonoBehaviour
 
         rb.linearVelocity = Vector3.zero;
         rb.angularVelocity = Vector3.zero;
+
+        if (equipmentTracker != null)
+        {
+            equipmentTracker.OnRelease();
+        }
 
         Debug.Log("Paddle released");
     }

@@ -1,40 +1,76 @@
+
 using UnityEngine;
+using System.Collections.Generic;
 
 public class ServiceEquipmentTracker : MonoBehaviour
 {
     public bool isPaddle;
 
-    private static bool paddleHeld;
-    private static bool ballHeld;
+    private static HashSet<ServiceEquipmentTracker>
+        heldPaddles = new HashSet<ServiceEquipmentTracker>();
+
+    private static HashSet<ServiceEquipmentTracker>
+        heldBalls = new HashSet<ServiceEquipmentTracker>();
+
+    public static bool PaddleHeld => heldPaddles.Count > 0;
+    public static bool BallHeld => heldBalls.Count > 0;
 
     public void OnGrab()
     {
         if (isPaddle)
-            paddleHeld = true;
-        else
-            ballHeld = true;
-
-        if (paddleHeld && ballHeld)
         {
-            ServiceLesson lesson =
-                FindFirstObjectByType<ServiceLesson>();
-
-            if (lesson != null)
-                lesson.EquipmentGrabbed();
+            heldPaddles.Add(this);
+            Debug.Log("SERVICE: Paddle grabbed");
         }
+        else
+        {
+            heldBalls.Add(this);
+            Debug.Log("SERVICE: Ball grabbed");
+        }
+
+        NotifyLesson();
     }
 
     public void OnRelease()
     {
-        if (isPaddle)
-            paddleHeld = false;
-        else
-            ballHeld = false;
+        heldPaddles.Remove(this);
+        heldBalls.Remove(this);
+
+        NotifyLesson();
+
+        Debug.Log(
+            isPaddle
+            ? "SERVICE: Paddle released"
+            : "SERVICE: Ball released"
+        );
+    }
+
+    private static void NotifyLesson()
+    {
+        ServiceLesson lesson =
+            FindFirstObjectByType<ServiceLesson>();
+
+        if (lesson != null)
+        {
+            lesson.EquipmentGrabbed();
+        }
+    }
+
+    private void OnDisable()
+    {
+        OnRelease();
     }
 
     public static void ResetEquipment()
     {
-        paddleHeld = false;
-        ballHeld = false;
+        heldPaddles.RemoveWhere(
+            item => item == null ||
+            !item.isActiveAndEnabled
+        );
+
+        heldBalls.RemoveWhere(
+            item => item == null ||
+            !item.isActiveAndEnabled
+        );
     }
 }

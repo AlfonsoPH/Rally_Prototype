@@ -26,6 +26,7 @@ public class ServiceLesson : MonoBehaviour
         ResetLesson();
     }
 
+
     public void StartLesson()
     {
         if (lessonActive) return;
@@ -39,13 +40,19 @@ public class ServiceLesson : MonoBehaviour
 
         feedbackText.text =
             "Grab equipment and enter the yellow zone.";
+
+        EquipmentGrabbed();
     }
+
 
     public void EquipmentGrabbed()
     {
         if (!lessonActive) return;
 
-        equipmentGrabbed = true;
+        equipmentGrabbed =
+            ServiceEquipmentTracker.PaddleHeld &&
+            ServiceEquipmentTracker.BallHeld;
+
         CheckFirstObjective();
     }
 
@@ -62,9 +69,15 @@ public class ServiceLesson : MonoBehaviour
         playerInZone = false;
     }
 
+
     private void CheckFirstObjective()
     {
-        if (currentObjective != 0) return;
+        if (!lessonActive || currentObjective != 0)
+            return;
+
+        equipmentGrabbed =
+            ServiceEquipmentTracker.PaddleHeld &&
+            ServiceEquipmentTracker.BallHeld;
 
         if (equipmentGrabbed && playerInZone)
         {
@@ -76,6 +89,7 @@ public class ServiceLesson : MonoBehaviour
                 "Perform a successful practice serve.";
         }
     }
+
 
     public void ValidServe()
     {
